@@ -1,6 +1,7 @@
 import java.util.HashSet;
 import java.util.Scanner;
 
+//Rama errores
 public class App {
     public static void main(String[] args)  {
         Scanner scanner= new Scanner(System.in);
